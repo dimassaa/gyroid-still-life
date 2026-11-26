@@ -1,8 +1,8 @@
 PY := .venv/bin/python
 
-.PHONY: all preview still anim audio spectrogram clean
+.PHONY: all preview still alt anim audio spectrogram passes clean
 
-all: still anim audio spectrogram
+all: still alt anim audio spectrogram passes
 
 preview:
 	$(PY) ray.py preview
@@ -18,6 +18,9 @@ audio:
 
 spectrogram: audio
 	$(PY) spectrogram.py
+
+passes:
+	$(PY) passes.py
 
 clean:
 	rm -rf out/frames out/preview.png
