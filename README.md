@@ -17,6 +17,7 @@ standard library.
 | `out/gyroid_spectrogram.png` | log-frequency cover art for the track |
 | `out/gyroid.mp4`, `out/gyroid.gif` | 40-frame camera orbit around the block |
 | `out/gyroid_backlit.png` | 1280×720 alternate view, low sun behind the lattice |
+| `out/passes.png` | beauty / normal / AO / shadow / material / depth contact sheet |
 | `out/preview.png` | 640×360 quick look |
 | `out/frames/` | the individual animation frames |
 
@@ -33,6 +34,7 @@ python3 -m venv .venv
 .venv/bin/python ray.py ascii         # the scene in the terminal, ~0.5 s
 .venv/bin/python music.py             # out/gyroid.wav, ~5 s
 .venv/bin/python spectrogram.py       # out/gyroid_spectrogram.png
+.venv/bin/python passes.py            # out/passes.png debug contact sheet
 ```
 
 The renderer splits the frame into horizontal bands and traces them on
@@ -82,6 +84,7 @@ cube) gives the solid-with-void-channels look of a real 3D-printed lattice.
 ray.py           SDF scene, tracer, shading, PNG writer, CLI
 music.py         synthesiser and WAV writer
 spectrogram.py    STFT cover art, reuses ray.write_png
+passes.py         debug contact sheet: normal, AO, shadow, material, depth
 out/             rendered artefacts
 ```
 
