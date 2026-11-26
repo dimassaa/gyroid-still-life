@@ -3,9 +3,11 @@
 Pure numpy + the standard library. PNG encoding and tonemapping are done here,
 so the output does not depend on any image library.
 
-    .venv/bin/python ray.py still     # out/gyroid.png      (1280x720)
-    .venv/bin/python ray.py anim      # out/frames/*.png    (640x360, 72 frames)
-    .venv/bin/python ray.py preview   # out/preview.png     (quick look)
+    .venv/bin/python ray.py still     # out/gyroid.png         (1280x720)
+    .venv/bin/python ray.py alt       # out/gyroid_backlit.png (1280x720)
+    .venv/bin/python ray.py anim      # out/frames/*.png       (40 frames, 480x270)
+    .venv/bin/python ray.py preview   # out/preview.png        (640x360 quick look)
+    .venv/bin/python ray.py ascii     # the scene, in the terminal
 """
 from __future__ import annotations
 
