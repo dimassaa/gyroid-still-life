@@ -467,6 +467,14 @@ def still() -> None:
     print("wrote out/gyroid.png")
 
 
+def alt() -> None:
+    """Backlit view: the low sun shines through the lattice walls."""
+    img = render(1280, 720, (-2.40, 1.55, -4.20), (0.00, 1.00, 0.10), 40.0,
+                 ssaa=2, exposure=0.92)
+    write_png("out/gyroid_backlit.png", img)
+    print("wrote out/gyroid_backlit.png")
+
+
 def preview() -> None:
     os.makedirs("out", exist_ok=True)
     img = render(640, 360, EYE, TARGET, FOV, ssaa=1, exposure=0.92)
@@ -510,6 +518,8 @@ if __name__ == "__main__":
         anim(int(sys.argv[2]) if len(sys.argv) > 2 else 40)
     elif cmd == "preview":
         preview()
+    elif cmd == "alt":
+        alt()
     elif cmd == "ascii":
         ascii_art(int(sys.argv[2]) if len(sys.argv) > 2 else 120)
     else:

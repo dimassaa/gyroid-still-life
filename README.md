@@ -16,6 +16,7 @@ standard library.
 | `out/gyroid.wav` | 37 s ambient loop, 48 kHz stereo |
 | `out/gyroid_spectrogram.png` | log-frequency cover art for the track |
 | `out/gyroid.mp4`, `out/gyroid.gif` | 40-frame camera orbit around the block |
+| `out/gyroid_backlit.png` | 1280×720 alternate view, low sun behind the lattice |
 | `out/preview.png` | 640×360 quick look |
 | `out/frames/` | the individual animation frames |
 
@@ -27,6 +28,7 @@ python3 -m venv .venv
 
 .venv/bin/python ray.py preview       # 640x360 quick look, ~3 s
 .venv/bin/python ray.py still         # 1280x720 hero image, ~80 s
+.venv/bin/python ray.py alt           # backlit alternate view, ~60 s
 .venv/bin/python ray.py anim          # 40 orbit frames, ~5 min
 .venv/bin/python ray.py ascii         # the scene in the terminal, ~0.5 s
 .venv/bin/python music.py             # out/gyroid.wav, ~5 s
