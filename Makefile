@@ -1,14 +1,17 @@
 PY := .venv/bin/python
 
-.PHONY: all preview still alt anim audio spectrogram passes clean
+.PHONY: all preview still poster alt anim audio spectrogram passes clean
 
-all: still alt anim audio spectrogram passes
+all: still poster alt anim audio spectrogram passes
 
 preview:
 	$(PY) ray.py preview
 
 still:
 	$(PY) ray.py still
+
+poster:
+	$(PY) ray.py poster
 
 anim:
 	$(PY) ray.py anim

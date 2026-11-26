@@ -12,6 +12,7 @@ standard library.
 
 | file | what it is |
 | --- | --- |
+| `out/gyroid_poster.png` | 1920×1080 master, 2×2 supersampled (traced at 4K) |
 | `out/gyroid.png` | 1280×720 still, 2×2 supersampled (traced at 2560×1440) |
 | `out/gyroid.wav` | 37 s ambient loop, 48 kHz stereo |
 | `out/gyroid_spectrogram.png` | log-frequency cover art for the track |
@@ -30,6 +31,7 @@ python3 -m venv .venv
 
 .venv/bin/python ray.py preview       # 640x360 quick look, ~3 s
 .venv/bin/python ray.py still         # 1280x720 hero image, ~80 s
+.venv/bin/python ray.py poster        # 1080p master traced at 4K, ~3 min
 .venv/bin/python ray.py alt           # backlit alternate view, ~60 s
 .venv/bin/python ray.py anim          # 40 orbit frames, ~5 min
 .venv/bin/python ray.py ascii         # the scene in the terminal, ~0.5 s

@@ -469,6 +469,13 @@ def still() -> None:
     print("wrote out/gyroid.png")
 
 
+def poster() -> None:
+    """1080p master, still traced at 4K and box-filtered down."""
+    img = render(1920, 1080, EYE, TARGET, FOV, ssaa=2, exposure=0.92)
+    write_png("out/gyroid_poster.png", img)
+    print("wrote out/gyroid_poster.png")
+
+
 def alt() -> None:
     """Backlit view: the low sun shines through the lattice walls."""
     img = render(1280, 720, (-2.40, 1.55, -4.20), (0.00, 1.00, 0.10), 40.0,
@@ -522,6 +529,8 @@ if __name__ == "__main__":
         preview()
     elif cmd == "alt":
         alt()
+    elif cmd == "poster":
+        poster()
     elif cmd == "ascii":
         ascii_art(int(sys.argv[2]) if len(sys.argv) > 2 else 120)
     else:
