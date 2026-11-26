@@ -15,7 +15,8 @@ standard library.
 | `out/gyroid.png` | 1280×720 still, 2×2 supersampled (traced at 2560×1440) |
 | `out/gyroid.wav` | 37 s ambient loop, 48 kHz stereo |
 | `out/gyroid_spectrogram.png` | log-frequency cover art for the track |
-| `out/gyroid.mp4`, `out/gyroid.gif` | 40-frame camera orbit around the block |
+| `out/gyroid.mp4` | 37 s orbit video with the soundtrack muxed in |
+| `out/gyroid.gif` | one 40-frame orbit loop, 480×270 |
 | `out/gyroid_backlit.png` | 1280×720 alternate view, low sun behind the lattice |
 | `out/passes.png` | beauty / normal / AO / shadow / material / depth contact sheet |
 | `out/preview.png` | 640×360 quick look |
@@ -85,7 +86,9 @@ ray.py           SDF scene, tracer, shading, PNG writer, CLI
 music.py         synthesiser and WAV writer
 spectrogram.py    STFT cover art, reuses ray.write_png
 passes.py         debug contact sheet: normal, AO, shadow, material, depth
-out/             rendered artefacts
+test_ray.py       unittest suite for the SDF, tracer, sky, PNG and WAV
+Makefile          every artefact as a target
+out/              rendered artefacts
 ```
 
 ## Known limitations
